@@ -1,4 +1,4 @@
-# 🐍 sasidhaars's Python Activity-Based Learning
+# 🐍 sasidhars's Python Activity-Based Learning
 too view the link : https://drive.google.com/file/d/12gizdX9wKRKm50uGzShu5d0iL-swtTNf/view?usp=sharing
 ### 10 Real-World Beginner-Level Python Case Studies
 
